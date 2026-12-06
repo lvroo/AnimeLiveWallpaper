@@ -1,6 +1,6 @@
-# Anime 4K Live Wallpaper (Mac Intel x86_64)
+# Anime 4K Live Wallpaper (Mac Intel x86_64)-(Apple Silicon)
 
-專為 **Intel Mac（macOS 13.0 Ventura / 14 Sonoma / 15 Sequoia）** 打造的原生 SwiftUI 動態桌布應用程式。
+專為 **Intel or Apple Silicon芯片 Mac（macOS 13.0 Ventura / 14 Sonoma / 15 Sequoia）** 打造的原生 SwiftUI 動態桌布應用程式。
 
 ## 功能特色
 1. **DesktopHut 動漫動態桌布瀏覽與分頁**：
@@ -16,7 +16,7 @@
 4. **系統選單列常駐控制**：
    - 關閉主視窗後動態桌布仍會在背景持續播放，可從上方選單列圖示隨時「播放 / 暫停」、「靜音 / 取消靜音」或「停止動態桌布」。
 
-## 在您的 Intel Mac 上一鍵建置 `.app`
+## 在您的 Intel or Apple Silicon Mac 上一鍵建置 `.app`
 1. 解壓縮 `AnimeLiveWallpaper-MacIntel.zip`。
 2. 開啟「終端機（Terminal）」，進入解壓縮後的資料夾：
    ```bash
